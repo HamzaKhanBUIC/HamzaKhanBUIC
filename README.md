@@ -1,6 +1,6 @@
 <a href="https://hamzakhanbuic.github.io/hamza-portfolio/"><img src="assets/hero.png" width="100%" alt="Hamza Imran. Cyber Security student at Air University, Karachi. I build AI agents and voice apps, and I put the decisions that matter in code the model can't override. 2nd place, Speechmatics track, lablab.ai Web Data UNLOCKED 2026. Top 10, USAII Global AI Hackathon 2026, 9th of 424 teams in qualifiers."></a>
 
-[Portfolio](https://hamzakhanbuic.github.io/hamza-portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hamza-imran-17569b383/) &nbsp;·&nbsp; [Email](mailto:hamza135252@gmail.com)
+[Portfolio](https://hamzakhanbuic.github.io/hamza-portfolio/) &nbsp;·&nbsp; [Resume](https://hamzakhanbuic.github.io/hamza-portfolio/resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hamza-imran-17569b383/) &nbsp;·&nbsp; [Email](mailto:hamza135252@gmail.com)
 
 [![XERJ Corpus Hub Contributor](https://hub.xerj.org/contributors/HamzaKhanBUIC/badge.svg)](https://hub.xerj.org/contributors/HamzaKhanBUIC)
 
